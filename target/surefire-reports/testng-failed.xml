@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Surefire suite]" verbose="0">
+  <test thread-count="5" name="Surefire test(failed)" verbose="0">
+    <classes>
+      <class name="JewelTest">
+        <methods>
+          <include name="resetFilterByTag"/>
+          <include name="goToJewel"/>
+          <include name="selectJewelByStatus"/>
+          <include name="setup"/>
+          <include name="createMetalWithIncorrectMaterial"/>
+          <include name="resetFilterByText"/>
+          <include name="teardown"/>
+          <include name="selectJewelByID"/>
+          <include name="createMetalAccountWithoutSellingPrice"/>
+          <include name="selectJewelByName"/>
+          <include name="createStoneWithIncorrectMaterial"/>
+          <include name="createMetalAccountMinMoreMax"/>
+          <include name="attemptToDelete"/>
+          <include name="deletingService"/>
+          <include name="useMultiFiltres"/>
+          <include name="selectJewelByExternalID"/>
+          <include name="selectJewelByType"/>
+        </methods>
+      </class> <!-- JewelTest -->
+      <class name="ExchangeTest">
+        <methods>
+          <include name="goToCurrencyExchange"/>
+          <include name="setup"/>
+          <include name="selectExchangesBySegment"/>
+          <include name="teardown"/>
+          <include name="attemptToDelete"/>
+        </methods>
+      </class> <!-- ExchangeTest -->
+      <class name="DepartmentTest">
+        <methods>
+          <include name="createDepartment"/>
+          <include name="setup"/>
+          <include name="teardown"/>
+          <include name="goToDepartment"/>
+        </methods>
+      </class> <!-- DepartmentTest -->
+      <class name="CardTest">
+        <methods>
+          <include name="deletingService"/>
+          <include name="selectCardsByPaymentSystem"/>
+          <include name="setup"/>
+          <include name="selectCardsByID"/>
+          <include name="teardown"/>
+          <include name="selectCardsByExternalID"/>
+          <include name="selectCardsByCardCategory"/>
+          <include name="createCardWithoutAttr"/>
+          <include name="goToCard"/>
+          <include name="selectCardsByCurrency"/>
+          <include name="selectCardsByStatus"/>
+          <include name="selectCardsByName"/>
+          <include name="resetFilterByText"/>
+          <include name="resetFilterByTag"/>
+        </methods>
+      </class> <!-- CardTest -->
+      <class name="LoginTest">
+        <methods>
+          <include name="setup"/>
+          <include name="teardown"/>
+          <include name="successLogin"/>
+        </methods>
+      </class> <!-- LoginTest -->
+      <class name="LoanTest">
+        <methods>
+          <include name="setup"/>
+          <include name="selectLoanByCurrency"/>
+          <include name="teardown"/>
+          <include name="selectLoanById"/>
+          <include name="selectLoanByCategory"/>
+          <include name="goToLoan"/>
+          <include name="selectCardsByName"/>
+          <include name="createLoanWithoutAttrAtBankPartner"/>
+          <include name="selectLoanByStatus"/>
+        </methods>
+      </class> <!-- LoanTest -->
+    </classes>
+  </test> <!-- Surefire test(failed) -->
+</suite> <!-- Failed suite [Surefire suite] -->
